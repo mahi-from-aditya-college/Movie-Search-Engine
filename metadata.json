@@ -1,0 +1,6 @@
+{
+  "name": "Movie Search Engine",
+  "description": "A high-performance movie search engine powered by OMDb, TMDB, and Gemini, featuring infinite scroll, pagination, filter systems, and smart fallback search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
